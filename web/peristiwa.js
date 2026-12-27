@@ -1,0 +1,22 @@
+// peristiwa.js — SATU daftar kejadian (detik VO). Gambar (animasi.js), bunyi (buat-suara.mjs), dan pemeriksaan (check.mjs) membaca angka yang sama, jadi suara selalu jatuh di frame sentuhan.
+// jenis: 'kontak' = dua benda bersentuhan di layar | 'gerak' = benda/kamera melintas | 'suasana' = ruang. sebab = apa yang terlihat di gambar pada frame itu.
+export const P = {
+  turus1: .06, turus2: .44, gerai: 4.42, tos0: 6.30, tahun: 9.66, london: 11.06, koper: 12.04, lempar: [12.30, 12.66, 13.02], kosong: 13.88, tirai: 14.36, buk: 14.98, gerbang: 16.40, tolak3: 18.90, tolakSemua: 19.36, koperJatuh: 19.72, duduk: 21.66,
+  barang: [25.95, 26.15, 26.42, 26.70, 26.92, 27.15, 27.38, 27.62, 27.80, 27.95, 28.10, 28.24, 28.38, 28.52], senter: 29.42, air: 30.98, usap: 31.44, balik: 32.56, tulis: 33.22, hormat: 38.04, plat: 38.68, nampan: 40.32, tos: 41.22,
+  pintu: 43.04, surat: 43.92, pena: 45.46, dorong: 46.00, lampu: 47.46, tandu: 50.60, klaper: 55.60, tongkat: [58.24, 58.84, 59.86, 60.38], pintu2: 61.40, sentuh: 63.68, bunga: 65.66, tali: [68.78, 69.08, 69.38],
+};
+const E = (t, bunyi, jenis, sebab, o = {}) => ({ t, bunyi, jenis, sebab, ...o });
+export const PERISTIWA = [
+  E(P.turus1, 'pena', 'kontak', 'ujung pena menggores garis turus di buku harian', { lama: .20 }), E(P.turus2, 'pena', 'kontak', 'pena mencoret garis kelima', { lama: .28 }), E(1.80, 'langkah', 'gerak', 'penumpang melintas tepat di depan kamera', { k: .7 }),
+  E(3.62, 'langkah', 'kontak', 'telapak Nasseri menapak saat berlari'), E(P.gerai, 'gerai', 'kontak', 'terali NO EXIT menghantam lantai'),
+  E(7.60, 'jet', 'gerak', 'pesawat melintas di depan kamera menuju landasan', { lama: 1.2 }), E(P.tahun, 'flap', 'kontak', 'bilah papan membalik ke 1988', { lama: .5 }), E(P.london, 'flap', 'kontak', 'bilah papan membalik ke LONDON', { lama: .45 }),
+  E(P.koper, 'gedebuk', 'kontak', 'kedua tangan menghantam koper yang terbuka', { k: .6 }), E(P.kosong, 'kain', 'kontak', 'kedua tangan membuka: kosong', { k: .8 }),
+  E(P.buk, 'gedebuk', 'kontak', 'Nasseri keluar dari tirai karet dan terduduk di ban bagasi'), E(P.gerbang, 'gerbang', 'kontak', 'palang paspor menutup di depan dadanya'), E(P.tolak3, 'flap', 'kontak', 'baris ketiga membalik menjadi REFUSED', { lama: .4 }), E(P.tolakSemua, 'flap', 'kontak', 'semua baris membalik menjadi REFUSED', { lama: .5, k: 1.3 }), E(P.koperJatuh, 'gedebuk', 'kontak', 'koper jatuh ke lantai', { k: .8 }),
+  E(P.duduk, 'kulit', 'kontak', 'badan Nasseri menekan dudukan kulit bangku merah'), E(24.60, 'detik', 'kontak', 'jarum detik jam bergerak'),
+  ...[1, 3, 5, 11].map((i, k) => E(P.barang[i], k % 2 ? 'tepuk' : 'gedebuk', 'kontak', ['cangkir mendarat di bangku', 'troli mendarat di lantai', 'koper mendarat di atas troli', 'kardus terakhir mendarat'][k], { k: .5 })),
+  E(P.senter, 'klik', 'kontak', 'petugas menyalakan senter', { k: .8 }), E(P.air, 'air', 'suasana', 'air mengalir dari keran ke wastafel', { lama: 1.0 }), E(P.balik, 'kertas', 'kontak', 'halaman majalah dibalik'), E(P.tulis, 'pena', 'kontak', 'pena menulis baris buku harian', { lama: 1.0 }),
+  E(35.10, 'roda', 'gerak', 'koper beroda melintas di depan kamera', { lama: .9 }), E(P.hormat, 'tepuk', 'kontak', 'tangan para pekerja menyentuh dahi: hormat', { k: .8 }), E(P.plat, 'ting', 'kontak', 'papan nama SIR ALFRED terangkat'), E(P.nampan, 'piring', 'kontak', 'nampan makanan mendarat di bangku'), E(P.tos, 'tepuk', 'kontak', 'dua telapak bertemu: tos'),
+  E(P.pintu, 'pintu', 'gerak', 'pintu keluar kaca bergeser terbuka', { lama: .6 }), E(P.surat, 'kertas', 'kontak', 'surat izin disodorkan ke depan', { k: 1 }), E(P.pena, 'klik', 'kontak', 'pena diletakkan, tidak jadi menulis'), E(P.dorong, 'geser', 'kontak', 'telapak mendorong surat menjauh', { lama: .3 }), E(P.lampu, 'klik', 'kontak', 'lampu bangku menyala'),
+  E(P.tandu, 'roda', 'gerak', 'tandu beroda melewati pintu', { lama: 1.1 }), E(P.klaper, 'klaper', 'kontak', 'bilah papan klaper mengatup'), E(P.tongkat[2], 'tongkat', 'kontak', 'ujung tongkat menyentuh lantai'), E(P.pintu2, 'pintu', 'gerak', 'pintu kaca terbuka untuknya', { lama: .6 }),
+  E(P.sentuh, 'kulit', 'kontak', 'telapak tua menyentuh kulit merah bangku', { k: .7 }), E(P.bunga, 'kertas', 'kontak', 'hero meletakkan bunga di bangku', { k: .5 }), E(P.tali[0], 'tali', 'kontak', 'hero menarik tali spanduk'), E(P.tali[2], 'tali', 'kontak', 'spanduk terulur penuh dan menegang', { k: 1.2 }),
+].sort((a, b) => a.t - b.t);

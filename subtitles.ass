@@ -1,0 +1,209 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Aeydam,Anton,64,&H00FFFFFF,&H0000FFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,60,60,400,1
+Style: Watermark,Anton,30,&H8CFFFFFF,&H8CFFFFFF,&HC8000000,&HFF000000,0,0,0,0,100,100,1,0,1,2,0,9,0,54,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:01:11.00,Watermark,,0,0,0,,@aeydmotion
+Dialogue: 0,0:00:00.01,0:00:00.20,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}He{\c&HFFFFFF&} lived
+Dialogue: 0,0:00:00.20,0:00:00.46,Aeydam,,0,0,0,,{\pos(540,1568)}He {\c&H00FFFF&}lived{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.46,0:00:00.70,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}in{\c&HFFFFFF&} an
+Dialogue: 0,0:00:00.70,0:00:00.91,Aeydam,,0,0,0,,{\pos(540,1568)}in {\c&H00FFFF&}an{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.91,0:00:01.50,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}airport{\c&HFFFFFF&} for
+Dialogue: 0,0:00:01.50,0:00:01.88,Aeydam,,0,0,0,,{\pos(540,1568)}airport {\c&H00FFFF&}for{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.88,0:00:02.57,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}eighteen{\c&HFFFFFF&} years
+Dialogue: 0,0:00:02.57,0:00:03.34,Aeydam,,0,0,0,,{\pos(540,1568)}eighteen {\c&H00FFFF&}years{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.36,0:00:03.54,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} he
+Dialogue: 0,0:00:03.54,0:00:03.70,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}he{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.70,0:00:03.93,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}was{\c&HFFFFFF&} not
+Dialogue: 0,0:00:03.93,0:00:04.41,Aeydam,,0,0,0,,{\pos(540,1568)}was {\c&H00FFFF&}not{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.41,0:00:04.79,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}allowed{\c&HFFFFFF&} to
+Dialogue: 0,0:00:04.79,0:00:04.95,Aeydam,,0,0,0,,{\pos(540,1568)}allowed {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.95,0:00:05.56,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}leave{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.09,0:00:06.53,Aeydam,,0,0,0,,{\pos(540,1635)}{\c&H00FFFF&}Mehran{\c&HFFFFFF&} Karimi
+Dialogue: 0,0:00:06.53,0:00:06.93,Aeydam,,0,0,0,,{\pos(540,1635)}Mehran {\c&H00FFFF&}Karimi{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.93,0:00:07.26,Aeydam,,0,0,0,,{\pos(540,1635)}{\c&H00FFFF&}Nasseri{\c&HFFFFFF&} arrived
+Dialogue: 0,0:00:07.26,0:00:07.62,Aeydam,,0,0,0,,{\pos(540,1635)}Nasseri {\c&H00FFFF&}arrived{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.62,0:00:08.01,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}at{\c&HFFFFFF&} Paris
+Dialogue: 0,0:00:08.01,0:00:08.20,Aeydam,,0,0,0,,{\pos(540,1568)}at {\c&H00FFFF&}Paris{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.20,0:00:08.49,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Charles{\c&HFFFFFF&} de
+Dialogue: 0,0:00:08.49,0:00:08.66,Aeydam,,0,0,0,,{\pos(540,1568)}Charles {\c&H00FFFF&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.66,0:00:08.98,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Gaulle{\c&HFFFFFF&} Airport
+Dialogue: 0,0:00:08.98,0:00:09.55,Aeydam,,0,0,0,,{\pos(540,1568)}Gaulle {\c&H00FFFF&}Airport{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.55,0:00:09.63,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}in{\c&HFFFFFF&} nineteen
+Dialogue: 0,0:00:09.63,0:00:10.12,Aeydam,,0,0,0,,{\pos(540,1568)}in {\c&H00FFFF&}nineteen{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.12,0:00:10.80,Aeydam,,0,0,0,,{\pos(540,1635)}{\c&H00FFFF&}eighty-eight{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.80,0:00:10.91,Aeydam,,0,0,0,,{\pos(540,1635)}{\c&H00FFFF&}on{\c&HFFFFFF&} his
+Dialogue: 0,0:00:10.91,0:00:11.02,Aeydam,,0,0,0,,{\pos(540,1635)}on {\c&H00FFFF&}his{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.02,0:00:11.13,Aeydam,,0,0,0,,{\pos(540,1635)}{\c&H00FFFF&}way{\c&HFFFFFF&} to
+Dialogue: 0,0:00:11.13,0:00:11.24,Aeydam,,0,0,0,,{\pos(540,1635)}way {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.24,0:00:11.78,Aeydam,,0,0,0,,{\pos(540,1693)}{\c&H00FFFF&}London{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.10,0:00:12.30,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}His{\c&HFFFFFF&} passport
+Dialogue: 0,0:00:12.30,0:00:12.98,Aeydam,,0,0,0,,{\pos(540,1568)}His {\c&H00FFFF&}passport{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.98,0:00:13.14,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} papers
+Dialogue: 0,0:00:13.14,0:00:13.53,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}papers{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.53,0:00:13.86,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}were{\c&HFFFFFF&} gone
+Dialogue: 0,0:00:13.86,0:00:14.22,Aeydam,,0,0,0,,{\pos(540,1568)}were {\c&H00FFFF&}gone{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.35,0:00:14.60,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Britain{\c&HFFFFFF&} sent
+Dialogue: 0,0:00:14.60,0:00:14.84,Aeydam,,0,0,0,,{\pos(540,1568)}Britain {\c&H00FFFF&}sent{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.84,0:00:14.99,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}him{\c&HFFFFFF&} back
+Dialogue: 0,0:00:14.99,0:00:15.61,Aeydam,,0,0,0,,{\pos(540,1568)}him {\c&H00FFFF&}back{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.81,0:00:16.09,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}France{\c&HFFFFFF&} would
+Dialogue: 0,0:00:16.09,0:00:16.39,Aeydam,,0,0,0,,{\pos(540,1568)}France {\c&H00FFFF&}would{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.39,0:00:16.52,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}not{\c&HFFFFFF&} let
+Dialogue: 0,0:00:16.52,0:00:16.74,Aeydam,,0,0,0,,{\pos(540,1568)}not {\c&H00FFFF&}let{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.74,0:00:16.97,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}him{\c&HFFFFFF&} enter
+Dialogue: 0,0:00:16.97,0:00:17.18,Aeydam,,0,0,0,,{\pos(540,1568)}him {\c&H00FFFF&}enter{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.18,0:00:17.27,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}the{\c&HFFFFFF&} country
+Dialogue: 0,0:00:17.27,0:00:17.91,Aeydam,,0,0,0,,{\pos(540,1568)}the {\c&H00FFFF&}country{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.20,0:00:18.36,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Iran{\c&HFFFFFF&} would
+Dialogue: 0,0:00:18.36,0:00:18.90,Aeydam,,0,0,0,,{\pos(540,1568)}Iran {\c&H00FFFF&}would{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.90,0:00:19.20,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}not{\c&HFFFFFF&} take
+Dialogue: 0,0:00:19.20,0:00:19.34,Aeydam,,0,0,0,,{\pos(540,1568)}not {\c&H00FFFF&}take{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.34,0:00:19.51,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}him{\c&HFFFFFF&} either
+Dialogue: 0,0:00:19.51,0:00:20.07,Aeydam,,0,0,0,,{\pos(540,1568)}him {\c&H00FFFF&}either{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.09,0:00:21.29,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}So{\c&HFFFFFF&} he
+Dialogue: 0,0:00:21.29,0:00:21.39,Aeydam,,0,0,0,,{\pos(540,1568)}So {\c&H00FFFF&}he{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.39,0:00:21.64,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}sat{\c&HFFFFFF&} down
+Dialogue: 0,0:00:21.64,0:00:21.99,Aeydam,,0,0,0,,{\pos(540,1568)}sat {\c&H00FFFF&}down{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.99,0:00:22.16,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}on{\c&HFFFFFF&} a
+Dialogue: 0,0:00:22.16,0:00:22.18,Aeydam,,0,0,0,,{\pos(540,1568)}on {\c&H00FFFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.18,0:00:22.41,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}red{\c&HFFFFFF&} bench
+Dialogue: 0,0:00:22.41,0:00:22.72,Aeydam,,0,0,0,,{\pos(540,1568)}red {\c&H00FFFF&}bench{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.72,0:00:22.83,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}in{\c&HFFFFFF&} Terminal
+Dialogue: 0,0:00:22.83,0:00:23.25,Aeydam,,0,0,0,,{\pos(540,1568)}in {\c&H00FFFF&}Terminal{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.25,0:00:23.78,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}One{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.19,0:00:24.40,Aeydam,,0,0,0,,{\pos(540,349)}{\c&H00FFFF&}and{\c&HFFFFFF&} he
+Dialogue: 0,0:00:24.40,0:00:24.57,Aeydam,,0,0,0,,{\pos(540,349)}and {\c&H00FFFF&}he{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.57,0:00:25.28,Aeydam,,0,0,0,,{\pos(540,349)}{\c&H00FFFF&}waited{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.83,0:00:26.12,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Days{\c&HFFFFFF&} became
+Dialogue: 0,0:00:26.12,0:00:26.68,Aeydam,,0,0,0,,{\pos(540,1568)}Days {\c&H00FFFF&}became{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.68,0:00:27.15,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}months{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.15,0:00:27.61,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Months{\c&HFFFFFF&} became
+Dialogue: 0,0:00:27.61,0:00:28.23,Aeydam,,0,0,0,,{\pos(540,1568)}Months {\c&H00FFFF&}became{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.23,0:00:28.88,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}years{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.29,0:00:29.41,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}He{\c&HFFFFFF&} slept
+Dialogue: 0,0:00:29.41,0:00:29.89,Aeydam,,0,0,0,,{\pos(540,1568)}He {\c&H00FFFF&}slept{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.89,0:00:30.21,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}on{\c&HFFFFFF&} that
+Dialogue: 0,0:00:30.21,0:00:30.41,Aeydam,,0,0,0,,{\pos(540,1568)}on {\c&H00FFFF&}that{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.41,0:00:30.71,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}bench{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.71,0:00:31.22,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}washed{\c&HFFFFFF&} in
+Dialogue: 0,0:00:31.22,0:00:31.29,Aeydam,,0,0,0,,{\pos(540,1568)}washed {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.29,0:00:31.43,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}the{\c&HFFFFFF&} staff
+Dialogue: 0,0:00:31.43,0:00:31.83,Aeydam,,0,0,0,,{\pos(540,1568)}the {\c&H00FFFF&}staff{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.83,0:00:32.32,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}showers{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.32,0:00:32.56,Aeydam,,0,0,0,,{\pos(540,272)}{\c&H00FFFF&}read{\c&HFFFFFF&} magazines
+Dialogue: 0,0:00:32.56,0:00:33.20,Aeydam,,0,0,0,,{\pos(540,272)}read {\c&H00FFFF&}magazines{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.20,0:00:33.46,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}wrote{\c&HFFFFFF&} in
+Dialogue: 0,0:00:33.46,0:00:33.66,Aeydam,,0,0,0,,{\pos(540,1568)}wrote {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.66,0:00:33.97,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}his{\c&HFFFFFF&} diary
+Dialogue: 0,0:00:33.97,0:00:34.62,Aeydam,,0,0,0,,{\pos(540,1568)}his {\c&H00FFFF&}diary{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.62,0:00:34.71,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} watched
+Dialogue: 0,0:00:34.71,0:00:35.10,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}watched{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.10,0:00:35.53,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}millions{\c&HFFFFFF&} of
+Dialogue: 0,0:00:35.53,0:00:35.66,Aeydam,,0,0,0,,{\pos(540,1568)}millions {\c&H00FFFF&}of{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.66,0:00:36.20,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}travelers{\c&HFFFFFF&} come
+Dialogue: 0,0:00:36.20,0:00:36.49,Aeydam,,0,0,0,,{\pos(540,1568)}travelers {\c&H00FFFF&}come{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.49,0:00:36.70,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} go
+Dialogue: 0,0:00:36.70,0:00:37.15,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}go{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.66,0:00:38.03,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Airport{\c&HFFFFFF&} workers
+Dialogue: 0,0:00:38.03,0:00:38.38,Aeydam,,0,0,0,,{\pos(540,1568)}Airport {\c&H00FFFF&}workers{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.38,0:00:38.58,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}called{\c&HFFFFFF&} him
+Dialogue: 0,0:00:38.58,0:00:38.67,Aeydam,,0,0,0,,{\pos(540,1568)}called {\c&H00FFFF&}him{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.67,0:00:38.87,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Sir{\c&HFFFFFF&} Alfred
+Dialogue: 0,0:00:38.87,0:00:39.54,Aeydam,,0,0,0,,{\pos(540,1568)}Sir {\c&H00FFFF&}Alfred{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.74,0:00:39.88,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}They{\c&HFFFFFF&} brought
+Dialogue: 0,0:00:39.88,0:00:40.23,Aeydam,,0,0,0,,{\pos(540,1568)}They {\c&H00FFFF&}brought{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.23,0:00:40.31,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}him{\c&HFFFFFF&} food
+Dialogue: 0,0:00:40.31,0:00:40.56,Aeydam,,0,0,0,,{\pos(540,1568)}him {\c&H00FFFF&}food{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.56,0:00:40.81,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}and{\c&HFFFFFF&} became
+Dialogue: 0,0:00:40.81,0:00:41.06,Aeydam,,0,0,0,,{\pos(540,1568)}and {\c&H00FFFF&}became{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.06,0:00:41.20,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}his{\c&HFFFFFF&} friends
+Dialogue: 0,0:00:41.20,0:00:41.90,Aeydam,,0,0,0,,{\pos(540,1568)}his {\c&H00FFFF&}friends{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.27,0:00:42.47,Aeydam,,0,0,0,,{\pos(540,349)}{\c&H00FFFF&}One{\c&HFFFFFF&} day
+Dialogue: 0,0:00:42.47,0:00:42.66,Aeydam,,0,0,0,,{\pos(540,349)}One {\c&H00FFFF&}day{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.66,0:00:43.04,Aeydam,,0,0,0,,{\pos(540,349)}{\c&H00FFFF&}France{\c&HFFFFFF&} finally
+Dialogue: 0,0:00:43.04,0:00:43.35,Aeydam,,0,0,0,,{\pos(540,349)}France {\c&H00FFFF&}finally{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.35,0:00:43.62,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}gave{\c&HFFFFFF&} him
+Dialogue: 0,0:00:43.62,0:00:43.91,Aeydam,,0,0,0,,{\pos(540,1568)}gave {\c&H00FFFF&}him{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.91,0:00:44.22,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}papers{\c&HFFFFFF&} to
+Dialogue: 0,0:00:44.22,0:00:44.38,Aeydam,,0,0,0,,{\pos(540,1568)}papers {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.38,0:00:44.84,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}leave{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.33,0:00:45.44,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}He{\c&HFFFFFF&} refused
+Dialogue: 0,0:00:45.44,0:00:45.84,Aeydam,,0,0,0,,{\pos(540,1568)}He {\c&H00FFFF&}refused{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.84,0:00:45.92,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}to{\c&HFFFFFF&} sign
+Dialogue: 0,0:00:45.92,0:00:46.23,Aeydam,,0,0,0,,{\pos(540,1568)}to {\c&H00FFFF&}sign{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.23,0:00:46.62,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}them{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.86,0:00:46.92,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}The{\c&HFFFFFF&} airport
+Dialogue: 0,0:00:46.92,0:00:47.46,Aeydam,,0,0,0,,{\pos(540,1568)}The {\c&H00FFFF&}airport{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.46,0:00:47.61,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}had{\c&HFFFFFF&} become
+Dialogue: 0,0:00:47.61,0:00:47.85,Aeydam,,0,0,0,,{\pos(540,1568)}had {\c&H00FFFF&}become{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.85,0:00:47.99,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}his{\c&HFFFFFF&} home
+Dialogue: 0,0:00:47.99,0:00:48.53,Aeydam,,0,0,0,,{\pos(540,1568)}his {\c&H00FFFF&}home{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.03,0:00:50.15,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}In{\c&HFFFFFF&} two
+Dialogue: 0,0:00:50.15,0:00:50.31,Aeydam,,0,0,0,,{\pos(540,1568)}In {\c&H00FFFF&}two{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.31,0:00:50.59,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}thousand{\c&HFFFFFF&} six
+Dialogue: 0,0:00:50.59,0:00:51.00,Aeydam,,0,0,0,,{\pos(540,1568)}thousand {\c&H00FFFF&}six{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.00,0:00:51.24,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}illness{\c&HFFFFFF&} forced
+Dialogue: 0,0:00:51.24,0:00:51.58,Aeydam,,0,0,0,,{\pos(540,1568)}illness {\c&H00FFFF&}forced{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.58,0:00:51.69,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}him{\c&HFFFFFF&} out
+Dialogue: 0,0:00:51.69,0:00:52.04,Aeydam,,0,0,0,,{\pos(540,1568)}him {\c&H00FFFF&}out{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.04,0:00:52.16,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}to{\c&HFFFFFF&} a
+Dialogue: 0,0:00:52.16,0:00:52.21,Aeydam,,0,0,0,,{\pos(540,1568)}to {\c&H00FFFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.21,0:00:52.96,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}hospital{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.96,0:00:53.19,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}then{\c&HFFFFFF&} to
+Dialogue: 0,0:00:53.19,0:00:53.27,Aeydam,,0,0,0,,{\pos(540,1568)}then {\c&H00FFFF&}to{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.27,0:00:53.70,Aeydam,,0,0,0,,{\pos(540,349)}{\c&H00FFFF&}shelters{\c&HFFFFFF&} in
+Dialogue: 0,0:00:53.70,0:00:53.80,Aeydam,,0,0,0,,{\pos(540,349)}shelters {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.80,0:00:54.51,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Paris{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.77,0:00:55.15,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Hollywood{\c&HFFFFFF&} even
+Dialogue: 0,0:00:55.15,0:00:55.36,Aeydam,,0,0,0,,{\pos(540,1568)}Hollywood {\c&H00FFFF&}even{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.36,0:00:55.54,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}made{\c&HFFFFFF&} a
+Dialogue: 0,0:00:55.54,0:00:55.58,Aeydam,,0,0,0,,{\pos(540,1568)}made {\c&H00FFFF&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.58,0:00:55.92,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}movie{\c&HFFFFFF&} inspired
+Dialogue: 0,0:00:55.92,0:00:56.25,Aeydam,,0,0,0,,{\pos(540,1568)}movie {\c&H00FFFF&}inspired{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.25,0:00:56.55,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}by{\c&HFFFFFF&} his
+Dialogue: 0,0:00:56.55,0:00:56.70,Aeydam,,0,0,0,,{\pos(540,1568)}by {\c&H00FFFF&}his{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.70,0:00:57.37,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}story{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.21,0:00:58.39,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}But{\c&HFFFFFF&} in
+Dialogue: 0,0:00:58.39,0:00:58.51,Aeydam,,0,0,0,,{\pos(540,1568)}But {\c&H00FFFF&}in{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.51,0:00:58.76,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}twenty{\c&HFFFFFF&} twenty-two
+Dialogue: 0,0:00:58.76,0:00:59.60,Aeydam,,0,0,0,,{\pos(540,1568)}twenty {\c&H00FFFF&}twenty-two{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.83,0:01:00.23,Aeydam,,0,0,0,,{\pos(540,1635)}{\c&H00FFFF&}old{\c&HFFFFFF&} and
+Dialogue: 0,0:01:00.23,0:01:00.34,Aeydam,,0,0,0,,{\pos(540,1635)}old {\c&H00FFFF&}and{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.34,0:01:01.06,Aeydam,,0,0,0,,{\pos(540,1693)}{\c&H00FFFF&}frail{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.13,0:01:01.37,Aeydam,,0,0,0,,{\pos(540,1693)}{\c&H00FFFF&}he{\c&HFFFFFF&} returned
+Dialogue: 0,0:01:01.37,0:01:01.70,Aeydam,,0,0,0,,{\pos(540,1693)}he {\c&H00FFFF&}returned{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.70,0:01:01.85,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}to{\c&HFFFFFF&} the
+Dialogue: 0,0:01:01.85,0:01:01.89,Aeydam,,0,0,0,,{\pos(540,1568)}to {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.89,0:01:02.38,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}same{\c&HFFFFFF&} airport
+Dialogue: 0,0:01:02.38,0:01:03.20,Aeydam,,0,0,0,,{\pos(540,1568)}same {\c&H00FFFF&}airport{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.53,0:01:03.66,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Two{\c&HFFFFFF&} months
+Dialogue: 0,0:01:03.66,0:01:03.86,Aeydam,,0,0,0,,{\pos(540,1568)}Two {\c&H00FFFF&}months{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.86,0:01:04.46,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}later{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.68,0:01:04.78,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}he{\c&HFFFFFF&} died
+Dialogue: 0,0:01:04.78,0:01:04.97,Aeydam,,0,0,0,,{\pos(540,1568)}he {\c&H00FFFF&}died{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.97,0:01:05.45,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}there{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.65,0:01:05.74,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}in{\c&HFFFFFF&} the
+Dialogue: 0,0:01:05.74,0:01:05.88,Aeydam,,0,0,0,,{\pos(540,1568)}in {\c&H00FFFF&}the{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.88,0:01:06.11,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}only{\c&HFFFFFF&} home
+Dialogue: 0,0:01:06.11,0:01:06.32,Aeydam,,0,0,0,,{\pos(540,1568)}only {\c&H00FFFF&}home{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.32,0:01:06.54,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}he{\c&HFFFFFF&} had
+Dialogue: 0,0:01:06.54,0:01:06.69,Aeydam,,0,0,0,,{\pos(540,1568)}he {\c&H00FFFF&}had{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.69,0:01:06.90,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}known{\c&HFFFFFF&} for
+Dialogue: 0,0:01:06.90,0:01:07.06,Aeydam,,0,0,0,,{\pos(540,1568)}known {\c&H00FFFF&}for{\c&HFFFFFF&}
+Dialogue: 0,0:01:07.06,0:01:07.44,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}eighteen{\c&HFFFFFF&} years
+Dialogue: 0,0:01:07.44,0:01:08.05,Aeydam,,0,0,0,,{\pos(540,1568)}eighteen {\c&H00FFFF&}years{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.10,0:01:09.44,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}Don't{\c&HFFFFFF&} forget
+Dialogue: 0,0:01:09.44,0:01:09.58,Aeydam,,0,0,0,,{\pos(540,1568)}Don't {\c&H00FFFF&}forget{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.58,0:01:09.78,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}to{\c&HFFFFFF&} follow
+Dialogue: 0,0:01:09.78,0:01:10.18,Aeydam,,0,0,0,,{\pos(540,1568)}to {\c&H00FFFF&}follow{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.18,0:01:10.82,Aeydam,,0,0,0,,{\pos(540,1568)}{\c&H00FFFF&}@aeydmotion{\c&HFFFFFF&}
